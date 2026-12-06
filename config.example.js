@@ -23,7 +23,7 @@ window.CONFIG = {
     //  MQTT Broker Configuration
     // ============================
     MQTT: {
-        broker: "10.54.134.87",
+        broker: "172.20.10.3",
         port: 9001,
         path: "",
         topics: {
